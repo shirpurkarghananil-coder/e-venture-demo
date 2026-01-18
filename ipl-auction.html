@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPL Auction | E-VENTURE 2026 | Entrepreneurship Event by E-Cell SGGSIE&T</title>
+    <meta name="description" content="IPL Auction Simulation at E-VENTURE 2026 - Strategic team-building challenge with ₹10,000 prize pool. Experience high-pressure decision-making and budget management." />
+    <meta name="author" content="E-Cell SGGSIE&T" />
+    <meta name="keywords" content="IPL Auction, E-Venture, E-Cell, SGGSIE&T, Strategic Simulation, Entrepreneurship, Auction Challenge, Nanded" />
+
+    <meta property="og:title" content="IPL Auction | E-VENTURE 2026 | E-Cell SGGSIE&T" />
+    <meta property="og:description" content="Strategic team-building challenge with ₹10,000 prize pool. Experience high-pressure decision-making in auction simulation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ECellSGGSIET" />
+    <link rel="stylesheet" href="assets/tailwind.css">
+    <style>
+      /* Additional styles for IPL Auction page */
+      .gradient-text {
+        background: linear-gradient(135deg, #8C703B 0%, #B89A5C 50%, #8C703B 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      
+      .player-card {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(140, 112, 59, 0.1);
+      }
+      
+      .player-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 40px rgba(140, 112, 59, 0.15);
+        border-color: rgba(140, 112, 59, 0.3);
+      }
+      
+      .strategy-item {
+        transition: all 0.3s ease;
+      }
+      
+      .strategy-item:hover {
+        transform: translateX(8px);
+        background: rgba(140, 112, 59, 0.05);
+      }
+      
+      .auction-pulse {
+        animation: auctionPulse 2s infinite;
+      }
+      
+      @keyframes auctionPulse {
+        0%, 100% { 
+          box-shadow: 0 0 20px rgba(140, 112, 59, 0.2);
+        }
+        50% { 
+          box-shadow: 0 0 40px rgba(140, 112, 59, 0.4);
+        }
+      }
+      
+      .slide-up {
+        animation: slideUp 0.6s ease-out forwards;
+      }
+      
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      .budget-counter {
+        font-family: monospace;
+        font-weight: 900;
+        letter-spacing: 2px;
+      }
+      
+      @media (max-width: 768px) {
+        .container {
+          padding-left: 1rem;
+          padding-right: 1rem;
+        }
+        
+        section {
+          padding-top: 3rem;
+          padding-bottom: 3rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-background text-foreground">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/90 backdrop-blur-md border-b border-border">
+      <div class="container mx-auto px-6">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="assets/e-venture-logo.png" alt="E-Venture" class="w-10 h-10 object-contain invert" />
+            <span class="font-display text-2xl text-gradient-gold hidden sm:block">E-VENTURE</span>
+          </a>
+
+          <!-- Desktop nav -->
+          <div class="hidden md:flex items-center gap-8">
+            <a href="index.html" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider">Home</a>
+            <a href="index.html#events" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider">Events</a>
+            <a href="#register" class="px-6 py-2 bg-primary text-primary-foreground font-display tracking-wider text-sm">REGISTER</a>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button id="mobileMenuBtn" class="md:hidden text-foreground p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden fixed top-20 left-0 right-0 bg-background/95 backdrop-blur-md border-b border-border p-6 transform -translate-y-full transition-transform duration-300 z-40 shadow-lg">
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider py-2 border-b border-border/50">Home</a>
+        <a href="index.html#events" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider py-2 border-b border-border/50">Events</a>
+        <a href="#register" class="px-6 py-3 bg-primary text-primary-foreground font-display tracking-wider text-sm text-center rounded-lg mt-2">REGISTER</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-gradient-hero noise-overlay pt-20">
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="flex flex-col items-center text-center">
+            <div class="mb-8">
+              <div class="w-32 h-32 md:w-40 md:h-40 bg-primary/20 rounded-full flex items-center justify-center mx-auto border-2 border-primary/30 auction-pulse">
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy text-primary">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.87 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.13 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-5xl sm:text-6xl md:text-8xl lg:text-[10rem] font-display text-gradient-gold leading-none tracking-wider mb-4 break-words">
+                IPL<br/>AUCTION
+              </h1>
+              <div class="h-1 glow-line mx-auto mt-4" style="width: 40%; max-width: 300px;"></div>
+            </div>
+            <div class="mt-6">
+              <span class="inline-block px-8 py-3 bg-primary text-primary-foreground font-display text-2xl md:text-3xl tracking-widest rounded-lg">
+                ₹10,000 PRIZE POOL
+              </span>
+            </div>
+            <p class="mt-8 text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl font-body font-light leading-relaxed px-4">
+              Step into the high-pressure world of the IPL auction and experience the thrill of real-time decision-making. Build the best team through smart bidding, sharp negotiation, and strategic budget management.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row gap-4">
+              <a href="#register" class="px-10 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                REGISTER NOW
+              </a>
+              <a href="#details" class="px-10 py-4 border-2 border-primary text-primary font-display text-xl tracking-wider hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+                LEARN MORE
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Overview -->
+      <section id="details" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+          <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <span class="text-primary font-display text-lg tracking-widest">STRATEGIC SIMULATION</span>
+              <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4 leading-tight">
+                BUILD YOUR<br/>DREAM TEAM
+              </h2>
+              <div class="mt-8 space-y-6 text-muted-foreground font-body">
+                <p class="text-lg leading-relaxed">
+                  The IPL Auction Simulation transforms the excitement of cricket auctions into an entrepreneurial challenge. Instead of cricketers, you'll be bidding for "players" representing essential business skills and resources needed for startup success.
+                </p>
+                <p class="text-lg leading-relaxed">
+                  This fast-paced competition tests your ability to think strategically under pressure, manage limited resources, and make split-second decisions that could make or break your team composition.
+                </p>
+                <p class="text-lg leading-relaxed">
+                  With a virtual budget of ₹80-100 crores, your team must build a balanced squad of 12-15 "players" covering all entrepreneurial competencies, from technical skills to marketing expertise.
+                </p>
+              </div>
+              <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
+                <div class="bg-gradient-card p-5 md:p-6 rounded-lg border border-border">
+                  <div class="text-2xl md:text-3xl font-display text-primary mb-2">₹80-100 CR</div>
+                  <div class="text-xs md:text-sm text-muted-foreground uppercase tracking-wider">Virtual Budget</div>
+                </div>
+                <div class="bg-gradient-card p-5 md:p-6 rounded-lg border border-border">
+                  <div class="text-2xl md:text-3xl font-display text-primary mb-2">8-10</div>
+                  <div class="text-xs md:text-sm text-muted-foreground uppercase tracking-wider">Franchise Teams</div>
+                </div>
+              </div>
+            </div>
+            <div class="relative">
+              <div class="bg-gradient-card p-6 md:p-10 rounded-lg border border-border shadow-glow">
+                <div class="text-center mb-8">
+                  <h3 class="font-display text-2xl text-foreground mb-2">Auction Features</h3>
+                  <p class="text-muted-foreground text-sm">What makes this simulation unique</p>
+                </div>
+                <div class="space-y-6">
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gavel"><path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">Real-time Bidding</h4>
+                      <p class="text-sm text-muted-foreground mt-1">Live auction with paddles, just like IPL</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pie-chart"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">Strategic Resources</h4>
+                      <p class="text-sm text-muted-foreground mt-1">"Players" represent business skills & resources</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-presentation"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">Final Presentation</h4>
+                      <p class="text-sm text-muted-foreground mt-1">Justify your team strategy to judges</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Player Categories -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">THE PLAYER POOL</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              SKILL CATEGORIES
+            </h2>
+            <p class="mt-6 text-muted-foreground max-w-2xl mx-auto font-body text-lg">
+              Bid for these entrepreneurial "players" representing essential business competencies
+            </p>
+          </div>
+          
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border player-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Technical Skills</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Software Development Expertise</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>AI/ML Specialization</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Product Design & UX</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Data Analytics Prowess</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Base Value</span>
+                  <div class="text-2xl font-display text-primary mt-1">₹5-15 CR</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border player-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Business Development</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Sales & Partnerships</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Market Expansion Strategy</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Client Acquisition</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Revenue Model Design</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Base Value</span>
+                  <div class="text-2xl font-display text-primary mt-1">₹8-20 CR</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border player-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Marketing & Branding</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Digital Marketing Mastery</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Content Strategy & Creation</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Social Media Influence</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Brand Positioning</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Base Value</span>
+                  <div class="text-2xl font-display text-primary mt-1">₹6-18 CR</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border player-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-finance"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Finance & Operations</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Financial Planning & Analysis</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Fundraising Expertise</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Operational Efficiency</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Legal & Compliance</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Base Value</span>
+                  <div class="text-2xl font-display text-primary mt-1">₹7-16 CR</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border player-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Leadership & Strategy</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Team Leadership</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Strategic Planning</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Crisis Management</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Innovation Strategy</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Base Value</span>
+                  <div class="text-2xl font-display text-primary mt-1">₹10-25 CR</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auction Process -->
+      <section class="py-24 relative">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">AUCTION DYNAMICS</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              HOW THE AUCTION WORKS
+            </h2>
+          </div>
+
+          <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-6 md:gap-10 mb-12 md:mb-16">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border strategy-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <span class="font-display text-xl">01</span>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Pre-Auction Strategy</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Teams analyze the player pool, set budget allocations for each skill category, and develop bidding strategies. Identify must-have players and budget ranges.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>30 minutes preparation time</span>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border strategy-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <span class="font-display text-xl">02</span>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Live Auction Phase</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Fast-paced bidding using paddles. Each player goes under the hammer with starting bids. Teams must adapt strategy based on competition spending.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>60-90 minutes auction duration</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 md:gap-10">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border strategy-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <span class="font-display text-xl">03</span>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Team Building Phase</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">After auction, teams finalize their 12-15 player squad. Analyze team composition, identify gaps, and prepare justification for selections.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>20 minutes team organization</span>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border strategy-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <span class="font-display text-xl">04</span>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Final Presentation</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Each franchise presents their team strategy to judges. Justify player selections, budget utilization, and overall entrepreneurial vision.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>5 minutes per team presentation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Judging Criteria -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">WINNING STRATEGY</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              JUDGING CRITERIA
+            </h2>
+            <p class="mt-6 text-muted-foreground max-w-2xl mx-auto font-body text-lg">
+              Teams are evaluated on multiple dimensions of strategic thinking and execution
+            </p>
+          </div>
+
+          <div class="max-w-5xl mx-auto">
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588 4 4 0 0 0 7.936 0A4 4 0 0 0 18 10.874a4 4 0 0 0-2.526-5.77A3 3 0 1 0 12 5Z"/><path d="M12 13v-2"/><path d="M12 19v-2"/><path d="M16 15h-2"/><path d="M10 15H8"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Strategic Planning</h3>
+                <p class="text-muted-foreground">Quality of pre-auction analysis, target identification, and budget allocation strategy.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-2xl font-display text-primary">30%</div>
+                  <div class="text-xs text-muted-foreground uppercase tracking-wider">Weightage</div>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Budget Management</h3>
+                <p class="text-muted-foreground">Efficient utilization of virtual budget, value-for-money acquisitions, and financial discipline.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-2xl font-display text-primary">25%</div>
+                  <div class="text-xs text-muted-foreground uppercase tracking-wider">Weightage</div>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Team Composition</h3>
+                <p class="text-muted-foreground">Balance of skills, synergy between players, and coverage of all entrepreneurial competencies.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-2xl font-display text-primary">25%</div>
+                  <div class="text-xs text-muted-foreground uppercase tracking-wider">Weightage</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6 md:gap-8 mt-6 md:mt-8">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-presentation"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Final Presentation</h3>
+                <p class="text-muted-foreground">Clarity of strategy justification, communication skills, and persuasiveness of the pitch.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-2xl font-display text-primary">20%</div>
+                  <div class="text-xs text-muted-foreground uppercase tracking-wider">Weightage</div>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Auction Performance</h3>
+                <p class="text-muted-foreground">Quick decision-making, adaptability during bidding, and psychological gameplay.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-2xl font-display text-primary">20%</div>
+                  <div class="text-xs text-muted-foreground uppercase tracking-wider">Bonus Points</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration -->
+      <section id="register" class="py-24 relative">
+        <div class="container mx-auto px-6">
+          <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+              <span class="text-primary font-display text-lg tracking-widest">JOIN THE AUCTION</span>
+              <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+                REGISTRATION DETAILS
+              </h2>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-10 rounded-lg border border-border">
+              <div class="grid md:grid-cols-2 gap-6 md:gap-10">
+                <div>
+                  <h3 class="text-3xl font-display text-foreground mb-6">Team Requirements</h3>
+                  <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">1</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Team Formation</h4>
+                        <p class="text-muted-foreground">Form a franchise team of 1-4 members. Individual participation allowed.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">2</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Franchise Identity</h4>
+                        <p class="text-muted-foreground">Create a unique franchise name and optionally design a team logo.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">3</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Registration</h4>
+                        <p class="text-muted-foreground">Register your franchise team by the deadline. Limited slots available.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-3xl font-display text-foreground mb-6">Key Guidelines</h3>
+                  <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">8-10 franchise teams will compete in the auction</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Each team gets virtual budget of ₹80-100 crores</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Final team must have 12-15 players across skill categories</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">All team members must be present during the auction</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-10 pt-10 border-t border-border">
+                <div class="text-center">
+                  <div class="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
+                    <div class="text-center">
+                      <div class="text-2xl font-display text-primary mb-2">Registration Fee</div>
+                      <div class="text-4xl font-display font-bold text-foreground">₹100</div>
+                      <div class="text-sm text-muted-foreground mt-1">per team</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="text-2xl font-display text-primary mb-2">Prize Pool</div>
+                      <div class="text-4xl font-display font-bold text-foreground">₹10,000</div>
+                      <div class="text-sm text-muted-foreground mt-1">for winning team</div>
+                    </div>
+                  </div>
+                  <a href="mailto:ecell@sggs.ac.in?subject=IPL Auction Registration - E-VENTURE 2026" class="inline-block px-12 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                    REGISTER YOUR FRANCHISE
+                  </a>
+                  <p class="text-sm text-muted-foreground mt-6">Includes participation, certificates for all team members, and networking opportunities</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">COMMON QUESTIONS</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              FREQUENTLY ASKED QUESTIONS
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto space-y-6">
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Do we need auction experience to participate?</h3>
+              <p class="text-muted-foreground">No prior auction experience is required. The event includes a briefing session explaining all rules and strategies. The focus is on strategic thinking rather than auction expertise.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">How are the "players" valued?</h3>
+              <p class="text-muted-foreground">Each player has a base value range based on skill category and expertise level. However, actual auction prices are determined by bidding competition among teams.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Can we trade players after the auction?</h3>
+              <p class="text-muted-foreground">No trades are allowed after the auction closes. Your final team is what you acquire during the bidding process. Strategic planning is crucial.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">What if we exceed our budget?</h3>
+              <p class="text-muted-foreground">Teams cannot exceed their allocated budget. Bids that would exceed remaining budget are invalid. Teams must track their spending throughout the auction.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Are there practice rounds?</h3>
+              <p class="text-muted-foreground">Yes, there will be a short practice round before the main auction to familiarize teams with the bidding process and auction dynamics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="py-24 relative bg-gradient-hero">
+        <div class="container mx-auto px-6">
+          <div class="text-center">
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mb-8">
+              READY TO BID FOR<br/>SUCCESS?
+            </h2>
+            <p class="text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
+              Join the IPL Auction Simulation at E-VENTURE 2026 and test your strategic thinking under pressure. Build your dream team, outbid competitors, and showcase your decision-making skills.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+              <a href="mailto:ecell@sggs.ac.in?subject=IPL Auction Registration - E-VENTURE 2026" class="px-12 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                REGISTER YOUR FRANCHISE
+              </a>
+              <a href="index.html" class="px-12 py-4 border-2 border-primary text-primary font-display text-xl tracking-wider hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+                VIEW ALL EVENTS
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative py-16 border-t border-border overflow-hidden">
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="grid md:grid-cols-3 gap-12 items-center">
+          <div class="flex flex-col items-center md:items-start">
+            <img src="assets/e-venture-logo.png" alt="E-Venture" class="w-16 h-16 object-contain invert mb-4" />
+            <h3 class="font-display text-2xl text-gradient-gold">IPL AUCTION 2026</h3>
+            <p class="text-muted-foreground text-sm mt-2 text-center md:text-left">
+              Strategic team-building challenge
+            </p>
+          </div>
+          <div class="flex flex-col items-center gap-4">
+            <div class="flex gap-8">
+              <a href="index.html" class="text-muted-foreground hover:text-primary transition-colors font-body">Home</a>
+              <a href="index.html#events" class="text-muted-foreground hover:text-primary transition-colors font-body">Events</a>
+              <a href="#register" class="text-muted-foreground hover:text-primary transition-colors font-body">Register</a>
+            </div>
+            <p class="text-xs text-muted-foreground mt-4">
+              Part of E-VENTURE 2026 by E-Cell SGGSIE&T
+            </p>
+          </div>
+          <div class="flex flex-col items-center md:items-end">
+            <img src="assets/ecell-logo.png" alt="E-Cell SGGSIE&T" class="w-20 h-20 object-contain mb-4" />
+            <p class="text-sm text-muted-foreground text-center md:text-right">
+              Entrepreneurship Cell<br />SGGSIE&T, Nanded
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.style.transform === 'translateY(0px)' || mobileMenu.classList.contains('translate-y-0');
+        
+        if (isOpen) {
+          mobileMenu.style.transform = 'translateY(-100%)';
+          mobileMenu.classList.remove('translate-y-0');
+        } else {
+          mobileMenu.style.transform = 'translateY(0px)';
+          mobileMenu.classList.add('translate-y-0');
+        }
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target) && mobileMenu.classList.contains('translate-y-0')) {
+          mobileMenu.style.transform = 'translateY(-100%)';
+          mobileMenu.classList.remove('translate-y-0');
+        }
+      });
+
+      // Smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          if(targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if(targetElement) {
+            // Close mobile menu if open
+            mobileMenu.style.transform = 'translateY(-100%)';
+            mobileMenu.classList.remove('translate-y-0');
+            
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // Add scroll animation
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('slide-up');
+          }
+        });
+      }, observerOptions);
+
+      // Observe elements for animation
+      document.querySelectorAll('.player-card, .strategy-item').forEach(el => {
+        observer.observe(el);
+      });
+
+      // Budget counter animation
+      const budgetElements = document.querySelectorAll('.budget-counter');
+      budgetElements.forEach(el => {
+        const finalValue = parseInt(el.textContent.replace(/[^0-9]/g, ''));
+        let currentValue = 0;
+        const increment = finalValue / 50;
+        
+        const counter = setInterval(() => {
+          currentValue += increment;
+          if (currentValue >= finalValue) {
+            currentValue = finalValue;
+            clearInterval(counter);
+          }
+          el.textContent = '₹' + Math.floor(currentValue) + ' CR';
+        }, 30);
+      });
+    </script>
+  </body>
+</html>

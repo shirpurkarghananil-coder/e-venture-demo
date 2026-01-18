@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startup Expo | E-VENTURE 2026 | Entrepreneurship Event by E-Cell SGGSIE&T</title>
+    <meta name="description" content="Startup Expo at E-VENTURE 2026 - Showcase your innovation through live demonstrations and interactive displays. Ideal validation platform for startups and innovators." />
+    <meta name="author" content="E-Cell SGGSIE&T" />
+    <meta name="keywords" content="Startup Expo, E-Venture, E-Cell, SGGSIE&T, Innovation Showcase, Product Demo, Entrepreneurship, Nanded" />
+
+    <meta property="og:title" content="Startup Expo | E-VENTURE 2026 | E-Cell SGGSIE&T" />
+    <meta property="og:description" content="Showcase your innovation through live demonstrations and interactive displays. Perfect platform for validation and feedback." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ECellSGGSIET" />
+    <link rel="stylesheet" href="assets/tailwind.css">
+    <style>
+      /* Additional styles for Startup Expo page */
+      .gradient-text {
+        background: linear-gradient(135deg, #8C703B 0%, #B89A5C 50%, #8C703B 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      
+      .expo-card {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(140, 112, 59, 0.1);
+      }
+      
+      .expo-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 40px rgba(140, 112, 59, 0.15);
+        border-color: rgba(140, 112, 59, 0.3);
+      }
+      
+      .benefit-item {
+        transition: all 0.3s ease;
+      }
+      
+      .benefit-item:hover {
+        transform: translateX(8px);
+        background: rgba(140, 112, 59, 0.05);
+      }
+      
+      .expo-pulse {
+        animation: expoPulse 2s infinite;
+      }
+      
+      @keyframes expoPulse {
+        0%, 100% { 
+          transform: scale(1);
+        }
+        50% { 
+          transform: scale(1.05);
+        }
+      }
+      
+      .slide-up {
+        animation: slideUp 0.6s ease-out forwards;
+      }
+      
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      .stall-glow {
+        box-shadow: 0 0 40px rgba(140, 112, 59, 0.1);
+      }
+      
+      @media (max-width: 768px) {
+        .container {
+          padding-left: 1rem;
+          padding-right: 1rem;
+        }
+        
+        section {
+          padding-top: 3rem;
+          padding-bottom: 3rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-background text-foreground">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/90 backdrop-blur-md border-b border-border">
+      <div class="container mx-auto px-6">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="assets/e-venture-logo.png" alt="E-Venture" class="w-10 h-10 object-contain invert" />
+            <span class="font-display text-2xl text-gradient-gold hidden sm:block">E-VENTURE</span>
+          </a>
+
+          <!-- Desktop nav -->
+          <div class="hidden md:flex items-center gap-8">
+            <a href="index.html" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider">Home</a>
+            <a href="index.html#events" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider">Events</a>
+            <a href="#register" class="px-6 py-2 bg-primary text-primary-foreground font-display tracking-wider text-sm">REGISTER</a>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button id="mobileMenuBtn" class="md:hidden text-foreground p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden fixed top-20 left-0 right-0 bg-background/95 backdrop-blur-md border-b border-border p-6 transform -translate-y-full transition-transform duration-300 z-40 shadow-lg">
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider py-2 border-b border-border/50">Home</a>
+        <a href="index.html#events" class="font-display text-lg text-foreground/80 hover:text-primary transition-colors tracking-wider py-2 border-b border-border/50">Events</a>
+        <a href="#register" class="px-6 py-3 bg-primary text-primary-foreground font-display tracking-wider text-sm text-center rounded-lg mt-2">REGISTER</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-gradient-hero noise-overlay pt-20">
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="flex flex-col items-center text-center">
+            <div class="mb-8">
+              <div class="w-32 h-32 md:w-40 md:h-40 bg-primary/20 rounded-full flex items-center justify-center mx-auto border-2 border-primary/30 expo-pulse">
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket text-primary">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.3.05-3.05-.64-.75-2.2-.8-3.05-.05z"/><path d="m12 15-3-3a9 9 0 0 1 3-12 9 9 0 0 1 12 3l-3 3"/><path d="M9 12 7.5 7.5"/><path d="m16.5 8.5-3 3"/>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-5xl sm:text-6xl md:text-8xl lg:text-[10rem] font-display text-gradient-gold leading-none tracking-wider mb-4 break-words">
+                STARTUP<br/>EXPO
+              </h1>
+              <div class="h-1 glow-line mx-auto mt-4" style="width: 40%; max-width: 300px;"></div>
+            </div>
+            <div class="mt-6">
+              <span class="inline-block px-8 py-3 bg-primary text-primary-foreground font-display text-2xl md:text-3xl tracking-widest rounded-lg">
+                IDEA VALIDATION PLATFORM
+              </span>
+            </div>
+            <p class="mt-8 text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl font-body font-light leading-relaxed px-4">
+              A vibrant platform that brings together innovators, entrepreneurs, and creative minds to showcase products, prototypes, and startup ideas through live demonstrations and interactive displays.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row gap-4">
+              <a href="#register" class="px-10 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                REGISTER NOW
+              </a>
+              <a href="#details" class="px-10 py-4 border-2 border-primary text-primary font-display text-xl tracking-wider hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+                LEARN MORE
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Overview -->
+      <section id="details" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+          <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <span class="text-primary font-display text-lg tracking-widest">SHOWCASE YOUR INNOVATION</span>
+              <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4 leading-tight">
+                WHERE IDEAS<br/>MEET AUDIENCE
+              </h2>
+              <div class="mt-8 space-y-6 text-muted-foreground font-body">
+                <p class="text-lg leading-relaxed">
+                  Startup Expo offers a real-world opportunity to engage with a diverse audience, gain valuable insights, and turn innovation into impact. It's your chance to present your vision to potential users, investors, and fellow innovators.
+                </p>
+                <p class="text-lg leading-relaxed">
+                  Whether you have a working prototype, a minimum viable product, or even a compelling concept, the Startup Expo provides the perfect stage to demonstrate your innovation and gather authentic feedback.
+                </p>
+                <p class="text-lg leading-relaxed">
+                  This is more than just a showcase—it's a learning laboratory where you can test, adapt, and evolve your idea based on real interactions and immediate responses from your target audience.
+                </p>
+              </div>
+              <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
+                <div class="bg-gradient-card p-5 md:p-6 rounded-lg border border-border">
+                  <div class="text-2xl md:text-3xl font-display text-primary mb-2">1-4</div>
+                  <div class="text-xs md:text-sm text-muted-foreground uppercase tracking-wider">Team Members</div>
+                </div>
+                <div class="bg-gradient-card p-5 md:p-6 rounded-lg border border-border">
+                  <div class="text-2xl md:text-3xl font-display text-primary mb-2">Full Day</div>
+                  <div class="text-xs md:text-sm text-muted-foreground uppercase tracking-wider">Exhibition Duration</div>
+                </div>
+              </div>
+            </div>
+            <div class="relative">
+              <div class="bg-gradient-card p-6 md:p-10 rounded-lg border border-border shadow-glow stall-glow">
+                <div class="text-center mb-8">
+                  <h3 class="font-display text-2xl text-foreground mb-2">Perfect For</h3>
+                  <p class="text-muted-foreground text-sm">Ideal participants and innovations</p>
+                </div>
+                <div class="space-y-6">
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cube"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">Working Prototypes</h4>
+                      <p class="text-sm text-muted-foreground mt-1">Physical or digital prototypes ready for testing</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bulb"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">Innovative Concepts</h4>
+                      <p class="text-sm text-muted-foreground mt-1">Early-stage ideas seeking validation</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                    <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-line-chart"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-display text-lg text-foreground">MVP Products</h4>
+                      <p class="text-sm text-muted-foreground mt-1">Minimum Viable Products ready for market feedback</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exhibition Benefits -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">WHY EXHIBIT?</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              KEY BENEFITS
+            </h2>
+            <p class="mt-6 text-muted-foreground max-w-2xl mx-auto font-body text-lg">
+              Transform your innovation journey with these powerful advantages
+            </p>
+          </div>
+          
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border expo-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Authentic Feedback</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Direct interaction with potential users</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Real-time reactions and suggestions</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Understand audience pain points</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Impact</span>
+                  <div class="text-lg font-display text-primary mt-1">Product Refinement</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border expo-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-network"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Valuable Networking</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Connect with industry experts</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Meet potential collaborators</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Build your supporter network</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Impact</span>
+                  <div class="text-lg font-display text-primary mt-1">Strategic Connections</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border expo-card">
+              <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6 mx-auto">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bar-chart"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              </div>
+              <h3 class="text-2xl font-display text-foreground text-center mb-4">Market Validation</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Test real-world market response</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Gauge user interest and demand</span>
+                </li>
+                <li class="flex items-start gap-3 text-sm text-muted-foreground">
+                  <span class="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                  <span>Identify target audience segments</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-border">
+                <div class="text-center">
+                  <span class="text-xs text-muted-foreground uppercase tracking-wider">Impact</span>
+                  <div class="text-lg font-display text-primary mt-1">Confident Scaling</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exhibition Experience -->
+      <section class="py-24 relative">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">YOUR EXHIBITION EXPERIENCE</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              WHAT TO EXPECT
+            </h2>
+          </div>
+
+          <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-6 md:gap-10 mb-12 md:mb-16">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border benefit-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tv"><rect width="20" height="15" x="2" y="7" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Live Demonstrations</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Showcase your product through live demonstrations that allow visitors to experience your innovation firsthand. Engage with them, explain features, and demonstrate real-world applications.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>Direct engagement with diverse audience</span>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border benefit-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake"><path d="m12 14 4-4"/><path d="M3 11l3-3 3 3"/><path d="M6 10v10"/><path d="M20 10v10"/><path d="M8 12h8"/><path d="M18 10l-3 3-3-3"/><path d="M12 14v7"/><path d="M3 11l9-9 9 9"/></svg>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Interactive Stalls</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Set up interactive stalls that not only display your product but also invite participation. Create memorable experiences that leave a lasting impression on visitors and potential users.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M12 3v6M6.803 6.803l4.243 4.243M3 12h6M6.803 17.197l4.243-4.243M12 21v-6M17.197 17.197l-4.243-4.243M21 12h-6M17.197 6.803l-4.243 4.243"/></svg>
+                  <span>Hands-on experience for visitors</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 md:gap-10">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border benefit-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-messages-square"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5Z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Direct Engagement</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Connect directly with visitors, potential users, and industry experts. Answer questions, gather initial reactions, and build a network of supporters for your venture.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588 4 4 0 0 0 7.936 0A4 4 0 0 0 18 10.874a4 4 0 0 0-2.526-5.77A3 3 0 1 0 12 5Z"/><path d="M12 13v-2"/><path d="M12 19v-2"/><path d="M16 15h-2"/><path d="M10 15H8"/></svg>
+                  <span>Collect honest feedback and insights</span>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border benefit-item">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                  </div>
+                  <h3 class="text-2xl font-display text-foreground">Market Insights</h3>
+                </div>
+                <p class="text-muted-foreground mb-6">Gain real-world insights and analyze market perception and user behavior. Use the experience to refine and enhance your product based on authentic user interactions.</p>
+                <div class="flex items-center gap-3 text-sm text-muted-foreground">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                  <span>Data-driven product improvement</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Facilities Provided -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">WE SUPPORT YOU</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              FACILITIES PROVIDED
+            </h2>
+            <p class="mt-6 text-muted-foreground max-w-2xl mx-auto font-body text-lg">
+              We ensure you have everything needed to showcase your innovation effectively
+            </p>
+          </div>
+
+          <div class="max-w-5xl mx-auto">
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Electricity & Setup</h3>
+                <p class="text-muted-foreground">Basic exhibition setup with reliable power supply for all demonstration needs. Multiple power outlets available per stall.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-sm text-muted-foreground uppercase tracking-wider">Included</div>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-table"><path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Dedicated Space</h3>
+                <p class="text-muted-foreground">Allocated exhibition area for product display and visitor interaction. Adequate space for your team and demonstration setup.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-sm text-muted-foreground uppercase tracking-wider">Included</div>
+                </div>
+              </div>
+
+              <div class="bg-gradient-card p-6 md:p-8 rounded-lg border border-border text-center">
+                <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mx-auto mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake"><path d="m12 14 4-4"/><path d="M3 11l3-3 3 3"/><path d="M6 10v10"/><path d="M20 10v10"/><path d="M8 12h8"/><path d="M18 10l-3 3-3-3"/><path d="M12 14v7"/><path d="M3 11l9-9 9 9"/></svg>
+                </div>
+                <h3 class="text-2xl font-display text-foreground mb-4">Logistical Support</h3>
+                <p class="text-muted-foreground">Well-organized exhibition space with logistical support throughout the event. Assistance with setup and troubleshooting.</p>
+                <div class="mt-6 pt-6 border-t border-border">
+                  <div class="text-sm text-muted-foreground uppercase tracking-wider">Included</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration -->
+      <section id="register" class="py-24 relative">
+        <div class="container mx-auto px-6">
+          <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+              <span class="text-primary font-display text-lg tracking-widest">JOIN THE EXPO</span>
+              <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+                REGISTRATION DETAILS
+              </h2>
+            </div>
+
+            <div class="bg-gradient-card p-6 md:p-10 rounded-lg border border-border">
+              <div class="grid md:grid-cols-2 gap-6 md:gap-10">
+                <div>
+                  <h3 class="text-3xl font-display text-foreground mb-6">Participation Requirements</h3>
+                  <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">1</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Team Formation</h4>
+                        <p class="text-muted-foreground">Form a team of 1-4 members. Solo innovators are welcome.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">2</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Exhibition Materials</h4>
+                        <p class="text-muted-foreground">Prepare prototype, posters, and documentation for display.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                      <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center text-primary flex-shrink-0">
+                        <span class="font-display">3</span>
+                      </div>
+                      <div>
+                        <h4 class="font-display text-lg text-foreground mb-2">Registration</h4>
+                        <p class="text-muted-foreground">Register your team by the deadline. Limited stalls available.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-3xl font-display text-foreground mb-6">What to Bring</h3>
+                  <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Working prototype or MVP (physical or digital)</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Presentation posters and visual aids</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Business plan summary and documentation</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle text-primary mt-1 flex-shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                      <p class="text-muted-foreground">Any special equipment for demonstration</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-10 pt-10 border-t border-border">
+                <div class="text-center">
+                  <div class="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
+                    <div class="text-center">
+                      <div class="text-2xl font-display text-primary mb-2">Registration Fee</div>
+                      <div class="text-4xl font-display font-bold text-foreground">₹100</div>
+                      <div class="text-sm text-muted-foreground mt-1">per team</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="text-2xl font-display text-primary mb-2">Included</div>
+                      <div class="text-4xl font-display font-bold text-foreground">Certificate</div>
+                      <div class="text-sm text-muted-foreground mt-1">for all participants</div>
+                    </div>
+                  </div>
+                  <a href="mailto:ecell@sggs.ac.in?subject=Startup Expo Registration - E-VENTURE 2026" class="inline-block px-12 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                    RESERVE YOUR STALL
+                  </a>
+                  <p class="text-sm text-muted-foreground mt-6">Includes exhibition space, certificate for all team members, and networking opportunities</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="py-24 relative bg-muted/20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <span class="text-primary font-display text-lg tracking-widest">QUESTIONS ANSWERED</span>
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mt-4">
+              FREQUENTLY ASKED QUESTIONS
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto space-y-6">
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Do I need a working prototype to participate?</h3>
+              <p class="text-muted-foreground">While a working prototype is ideal, it's not mandatory. You can participate with detailed concepts, MVPs, or even interactive presentations. The goal is to showcase innovation and gather feedback.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">What size stall will be provided?</h3>
+              <p class="text-muted-foreground">Each team gets a dedicated exhibition space approximately 6x6 feet. This includes a table, chairs, and power supply. The space is adequate for most demonstration setups.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Can we sell our products at the expo?</h3>
+              <p class="text-muted-foreground">The expo is primarily for demonstration and feedback. While you can take orders or collect leads, direct sales should be minimal. Focus should be on showcasing and gathering insights.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">Will there be judges evaluating our exhibit?</h3>
+              <p class="text-muted-foreground">While there's no formal judging or competition in Startup Expo, industry experts and mentors will be visiting stalls and providing valuable feedback. The focus is on learning, not competing.</p>
+            </div>
+
+            <div class="bg-gradient-card p-8 rounded-lg border border-border">
+              <h3 class="text-xl font-display text-foreground mb-4">What happens if we need special equipment?</h3>
+              <p class="text-muted-foreground">Basic power and setup is provided. For specialized equipment requirements, please contact us in advance so we can discuss feasibility and any additional arrangements needed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="py-24 relative bg-gradient-hero">
+        <div class="container mx-auto px-6">
+          <div class="text-center">
+            <h2 class="text-5xl md:text-7xl font-display text-gradient-gold mb-8">
+              READY TO SHOWCASE<br/>YOUR INNOVATION?
+            </h2>
+            <p class="text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
+              Join the Startup Expo at E-VENTURE 2026 and transform your idea into impact. Connect with potential users, gather valuable feedback, and take your venture to the next level.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+              <a href="mailto:ecell@sggs.ac.in?subject=Startup Expo Registration - E-VENTURE 2026" class="px-12 py-4 bg-primary text-primary-foreground font-display text-xl tracking-wider hover:shadow-gold transition-all duration-300">
+                RESERVE YOUR STALL
+              </a>
+              <a href="index.html" class="px-12 py-4 border-2 border-primary text-primary font-display text-xl tracking-wider hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+                VIEW ALL EVENTS
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative py-16 border-t border-border overflow-hidden">
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="grid md:grid-cols-3 gap-12 items-center">
+          <div class="flex flex-col items-center md:items-start">
+            <img src="assets/e-venture-logo.png" alt="E-Venture" class="w-16 h-16 object-contain invert mb-4" />
+            <h3 class="font-display text-2xl text-gradient-gold">STARTUP EXPO 2026</h3>
+            <p class="text-muted-foreground text-sm mt-2 text-center md:text-left">
+              Idea validation platform
+            </p>
+          </div>
+          <div class="flex flex-col items-center gap-4">
+            <div class="flex gap-8">
+              <a href="index.html" class="text-muted-foreground hover:text-primary transition-colors font-body">Home</a>
+              <a href="index.html#events" class="text-muted-foreground hover:text-primary transition-colors font-body">Events</a>
+              <a href="#register" class="text-muted-foreground hover:text-primary transition-colors font-body">Register</a>
+            </div>
+            <p class="text-xs text-muted-foreground mt-4">
+              Part of E-VENTURE 2026 by E-Cell SGGSIE&T
+            </p>
+          </div>
+          <div class="flex flex-col items-center md:items-end">
+            <img src="assets/ecell-logo.png" alt="E-Cell SGGSIE&T" class="w-20 h-20 object-contain mb-4" />
+            <p class="text-sm text-muted-foreground text-center md:text-right">
+              Entrepreneurship Cell<br />SGGSIE&T, Nanded
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.style.transform === 'translateY(0px)' || mobileMenu.classList.contains('translate-y-0');
+        
+        if (isOpen) {
+          mobileMenu.style.transform = 'translateY(-100%)';
+          mobileMenu.classList.remove('translate-y-0');
+        } else {
+          mobileMenu.style.transform = 'translateY(0px)';
+          mobileMenu.classList.add('translate-y-0');
+        }
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target) && mobileMenu.classList.contains('translate-y-0')) {
+          mobileMenu.style.transform = 'translateY(-100%)';
+          mobileMenu.classList.remove('translate-y-0');
+        }
+      });
+
+      // Smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          if(targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if(targetElement) {
+            // Close mobile menu if open
+            mobileMenu.style.transform = 'translateY(-100%)';
+            mobileMenu.classList.remove('translate-y-0');
+            
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // Add scroll animation
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('slide-up');
+          }
+        });
+      }, observerOptions);
+
+      // Observe elements for animation
+      document.querySelectorAll('.expo-card, .benefit-item').forEach(el => {
+        observer.observe(el);
+      });
+    </script>
+  </body>
+</html>
